@@ -2,19 +2,15 @@
   <img src="dukup-logo.png" alt="Dukup" width="520">
 </p>
 
-<h1 align="center">换个 Agent，接着干。</h1>
+<p align="center"><strong>English</strong> · <a href="https://github.com/Dukup/dukup/blob/main/README.zh-CN.md">简体中文</a></p>
 
-<p align="center">面向 Windows 的多 Agent 编程工作台 · 设计与原型阶段</p>
+<h1 align="center">Give Dukup a goal. It plans, builds, and verifies.</h1>
 
-## 在做什么
+**Dukup is a cross-platform workspace for AI coding agents.** Describe what you want to build and what a successful result looks like. Dukup breaks the work into tasks and assigns them to tools such as Codex, Claude Code, and OpenCode. Independent QA then checks the result against your criteria and reports what passed, what needs fixing, and what couldn't be verified.
 
-在 Codex、Claude Code 和 OpenCode 之间切换时，不用靠记忆找回上次的对话。Dukup 想把任务、会话和验收放到同一个工作台：用一句关键词找回讨论，用独立 QA 确认做出来的东西符合预期。
+- **Break down the work:** Turn a goal into actionable tasks and decide what can run in parallel.
+- **Build with the right tools:** Assign tasks to coding agents and review progress and code changes in one place.
+- **Verify independently:** Test a candidate build against your criteria and record the evidence.
+- **Find past context:** Search conversation history across tools and jump to the relevant message.
 
-## 首发计划
-
-- **执行任务**：在 Windows 上使用 Codex、Claude Code 和 OpenCode。
-- **找回对话**：跨工具搜索历史会话，跳到命中的消息。
-- **并行开发**：用 Git worktree 分开不同任务的改动，再集中查看差异。
-- **独立验收**：对候选版本记录测试证据，区分通过、失败和无法验证。
-
-目前尚未发布可下载版本。
+**Project status:** These are design goals. Dukup is currently in the design and prototype stage.
