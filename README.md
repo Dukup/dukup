@@ -1,16 +1,20 @@
-# Dukup
+<p align="center">
+  <img src="dukup-logo.png" alt="Dukup" width="520">
+</p>
 
-> 换个 Agent，接着干。
+<h1 align="center">换个 Agent，接着干。</h1>
 
-Dukup 是一款面向 Windows 的多 Agent 编程工作台。它把 Codex、Claude Code 和 OpenCode 的任务与会话放到同一个界面里：忘了之前在哪聊过，就搜一句关键词；改完代码，把待验收的版本交给独立 QA。
+<p align="center">面向 Windows 的多 Agent 编程工作台 · 设计与原型阶段</p>
+
+## 在做什么
+
+在 Codex、Claude Code 和 OpenCode 之间切换时，不用靠记忆找回上次的对话。Dukup 想把任务、会话和验收放到同一个工作台：用一句关键词找回讨论，用独立 QA 确认做出来的东西符合预期。
 
 ## 首发计划
 
-- **任务执行**：在 Windows 上通过 Codex、Claude Code 或 OpenCode 执行开发任务。
-- **会话搜索**：跨工具按关键词搜索历史对话，直接定位到命中的消息。
+- **执行任务**：在 Windows 上使用 Codex、Claude Code 和 OpenCode。
+- **找回对话**：跨工具搜索历史会话，跳到命中的消息。
 - **并行开发**：用 Git worktree 分开不同任务的改动，再集中查看差异。
-- **独立验收**：按验收标准测试候选版本，记录测试证据，并区分通过、失败和无法验证。
+- **独立验收**：对候选版本记录测试证据，区分通过、失败和无法验证。
 
-## 项目状态
-
-项目目前处于设计与原型阶段。以上是首发规划，暂无可下载版本。
+目前尚未发布可下载版本。
