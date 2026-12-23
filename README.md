@@ -1,16 +1,16 @@
-## Hi there 👋
+# Dukup
 
-<!--
-**Dukup/dukup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 换个 Agent，接着干。
 
-Here are some ideas to get you started:
+Dukup 是一款面向 Windows 的多 Agent 编程工作台。它把 Codex、Claude Code 和 OpenCode 的任务与会话放到同一个界面里：忘了之前在哪聊过，就搜一句关键词；改完代码，把待验收的版本交给独立 QA。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 首发计划
+
+- **任务执行**：在 Windows 上通过 Codex、Claude Code 或 OpenCode 执行开发任务。
+- **会话搜索**：跨工具按关键词搜索历史对话，直接定位到命中的消息。
+- **并行开发**：用 Git worktree 分开不同任务的改动，再集中查看差异。
+- **独立验收**：按验收标准测试候选版本，记录测试证据，并区分通过、失败和无法验证。
+
+## 项目状态
+
+项目目前处于设计与原型阶段。以上是首发规划，暂无可下载版本。
