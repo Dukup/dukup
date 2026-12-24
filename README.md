@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="dukup-logo.png" alt="Dukup" width="520">
+  <img src="https://github.com/Dukup/dukup/raw/f03d40768c731b48d24cf0551fbd4aeb3bca88f9/dukup-logo.png" alt="Dukup" width="520">
 </p>
 
 <p align="center"><strong>English</strong> · <a href="https://github.com/Dukup/dukup/blob/main/README.zh-CN.md">简体中文</a></p>
